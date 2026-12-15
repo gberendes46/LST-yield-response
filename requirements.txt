@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+rasterio
+geopandas
+earthengine-api   # only needed to rerun the Earth Engine exports
